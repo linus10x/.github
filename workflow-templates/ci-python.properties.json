@@ -1,0 +1,8 @@
+{
+  "categories": [
+    "Continuous integration",
+    "Python"
+  ],
+  "description": "Install with pip cache and run pytest. Least-privilege permissions, concurrency cancel-in-progress, SHA-pinned actions.",
+  "name": "CI (Python/pytest)"
+}
